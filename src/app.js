@@ -32,7 +32,7 @@ export function renderPage({ service = 'academy-app', message, commit, environme
 </style>
 </head>
 <body>
-<h1>${escapeHtml(message)}</h1>
+<h1>Message2: ${escapeHtml(message)}</h1>
 <dl>
   <dt>Service</dt><dd><code id="service">${escapeHtml(service)}</code></dd>
   <dt>Commit</dt><dd><code id="commit">${escapeHtml(commit)}</code></dd>
